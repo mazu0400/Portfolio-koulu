@@ -1,0 +1,4 @@
+
+User-agent: *
+Allow: /
+Sitemap: https://mazu0400.github.io/Portfolio-koulu/sitemap.xml
